@@ -242,6 +242,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.25,
+          "drill": 0.15
         }
       ],
       "zones_allow_external_fillets": false
@@ -528,11 +532,23 @@
       },
       {
         "clearance": 0.2,
-        "name": "POWER_3V3",
+        "name": "+15V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.7,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.3,
+        "wire_width": 12
+      },
+      {
+        "clearance": 0.2,
+        "name": "POWER_3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
         "tuning_profile": "",
         "via_diameter": 0.7,
         "via_drill": 0.3
@@ -543,7 +559,24 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "+15V",
+        "pattern": "*+15V*"
+      },
+      {
+        "netclass": "Default",
+        "pattern": ""
+      },
+      {
+        "netclass": "POWER_3V3",
+        "pattern": "*+3.3V*"
+      },
+      {
+        "netclass": "+15V",
+        "pattern": "*ANT"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

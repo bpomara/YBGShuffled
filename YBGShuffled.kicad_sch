@@ -10677,6 +10677,16 @@
 		)
 		(uuid "2cb5343c-922d-4cd2-9e32-2c8c7c6cdd97")
 	)
+	(label "D+"
+		(at 137.16 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ff9e8bc-4962-4463-b1b9-b44d970e025d")
+	)
 	(label "MISO"
 		(at 80.01 173.99 0)
 		(effects
@@ -10976,6 +10986,16 @@
 			(justify left bottom)
 		)
 		(uuid "9f050f21-ddd7-4cb2-9569-c879c392eb55")
+	)
+	(label "D-"
+		(at 137.16 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4df392f-b447-4141-aa31-9a5a1d964f0d")
 	)
 	(label "TXD0"
 		(at 198.12 227.33 0)
@@ -16928,7 +16948,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fcdd292-556d-42e1-9913-a916c505f517")
-		(property "Reference" "R_PULLUP_LORA1"
+		(property "Reference" "R_SCK_LORA1"
 			(at 254 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17003,7 +17023,7 @@
 		(instances
 			(project "YBGShuffled"
 				(path "/959c9392-f133-4093-aa07-00a450d9d3ba"
-					(reference "R_PULLUP_LORA1")
+					(reference "R_SCK_LORA1")
 					(unit 1)
 				)
 			)
